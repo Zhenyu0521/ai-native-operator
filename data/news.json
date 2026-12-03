@@ -1,7 +1,119 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "workflow": "follow-builders",
   "groups": [
+    {
+      "title": "AI Builders Digest",
+      "date": "2026-12-03",
+      "source": "follow-builders",
+      "source_url": "https://github.com/zarazhangrui/follow-builders",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 15,
+        "totalTweets": 26,
+        "blogPosts": 0,
+        "feedGeneratedAt": "2026-12-03T06:41:17.053Z"
+      },
+      "sections": {
+        "x_twitter": [
+          {
+            "author": "Claude",
+            "role": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Tal…",
+            "summary": "Claude is now available on premises through AWS AI Factories in approved geographies. Organizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the in… / A look inside Sydney’s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines.",
+            "urls": [
+              "https://x.com/claudeai/status/2128280613883162826",
+              "https://x.com/claudeai/status/2128148913991397700"
+            ]
+          },
+          {
+            "author": "Thibault Sottiaux",
+            "role": "Codex & ChatGPT @OpenAI",
+            "summary": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+            "urls": [
+              "https://x.com/thsottiaux/status/2128180097371021400"
+            ]
+          },
+          {
+            "author": "Sam Altman",
+            "role": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+            "summary": "Dots come to Plus today! And the EU. Also a redesign of the ChatGPT app I like much better.",
+            "urls": [
+              "https://x.com/sama/status/2128248766792618217"
+            ]
+          },
+          {
+            "author": "Garry Tan",
+            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
+            "summary": "Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa Boudin is coming for NYC. We organized, and you need to also. / How many people who were on the Forbes Midas List top 10 could also be on the GitHub top 10 open source contributors of the month? Thanks for using gstack :-)",
+            "urls": [
+              "https://x.com/garrytan/status/2128295066825625763",
+              "https://x.com/garrytan/status/2128313838764544295"
+            ]
+          },
+          {
+            "author": "Guillermo Rauch",
+            "role": "@vercel CEO",
+            "summary": "We’re shipping experimental native (Go) routes support in @nextjs to ease the transition into a more performant and predictable world. And the compiler is now much faster! / 🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 and 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚍𝚎𝚌𝚒𝚜𝚒𝚘𝚗). For example, if your coding agent is connected to our MCP…",
+            "urls": [
+              "https://x.com/rauchg/status/2128184275874746566",
+              "https://x.com/rauchg/status/2128193805446746423"
+            ]
+          },
+          {
+            "author": "Thariq",
+            "role": "at your service @openai, formerly Claude Code @anthropicai",
+            "summary": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance though there are still tricky ques…",
+            "urls": [
+              "https://x.com/trq212/status/2128294166715380114"
+            ]
+          },
+          {
+            "author": "Peter Yang",
+            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
+            "summary": "This woman is a visionary / Grade 3 US public school math: 281 + 115 = ? Grade 3 Russian math: What the sum of all the two-digit odd numbers? Russians don’t mess around.",
+            "urls": [
+              "https://x.com/petergyang/status/2128277775169814739",
+              "https://x.com/petergyang/status/2128338342727360672"
+            ]
+          },
+          {
+            "author": "Peter Steinberger",
+            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
+            "summary": "nature is healing",
+            "urls": [
+              "https://x.com/steipete/status/2128313928493195622"
+            ]
+          },
+          {
+            "author": "Josh Woodward",
+            "role": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+            "summary": "New in Gemini: You can now give tasks to Gemini in 184 more countries for free! With the new Gemini models, we've been able to go from 6 to 184 countries/territories in the last 15 days. Most people still treat AI like… / We’re hoping to enable it for Europe next… stay tuned! Let us know how you’re liking it or how we can make it better!",
+            "urls": [
+              "https://x.com/joshwoodward/status/2128229982975689048",
+              "https://x.com/joshwoodward/status/2128229984515006638"
+            ]
+          },
+          {
+            "author": "Amjad Masad",
+            "role": "ceo @replit. civilizationist",
+            "summary": "The best AI safety proposals are ones that harness the competitive dynamics of the industry rather than fight them. Tying RSI to public deployment is an elegant example of this.",
+            "urls": [
+              "https://x.com/amasad/status/2128279527873028432"
+            ]
+          }
+        ],
+        "official_blogs": [],
+        "podcasts": [
+          {
+            "source": "Latent Space",
+            "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+            "summary": "Is biology is more complicated than human thought. How do you have taste in picking the right model? And I, I think that's like the billion-dollar question. Like, if I had depression in a dish, depression will be solved, right? You just do a CRISPR library on like that. It's just not true, right? There's a complexity of that disease that's kind of more emer…",
+            "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo"
+          }
+        ]
+      },
+      "errors": []
+    },
     {
       "title": "AI Builders Digest",
       "date": "2026-12-02",
@@ -674,119 +786,6 @@
             "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
             "summary": "Speaker 1 | 00:00 - 00:22 Please join me in a round of applause for Noam and Alfred. Hey, Noam. Thank you for coming. It's been a rainy day, and this is this is actually all because of you, because you started studying poker for a while. You and I talked a little bit about your research before you went to OpenAI. Speaker 1 | 00:22 - 00:35 You went from stud…",
             "url": "https://www.youtube.com/watch?v=tRaFbDFBl_A"
-          }
-        ]
-      },
-      "errors": []
-    },
-    {
-      "title": "AI Builders Digest",
-      "date": "2026-11-25",
-      "source": "follow-builders",
-      "source_url": "https://github.com/zarazhangrui/follow-builders",
-      "stats": {
-        "podcastEpisodes": 1,
-        "xBuilders": 16,
-        "totalTweets": 34,
-        "blogPosts": 0,
-        "feedGeneratedAt": "2026-11-25T06:30:31.369Z"
-      },
-      "sections": {
-        "x_twitter": [
-          {
-            "author": "Thibault Sottiaux",
-            "role": "Codex & ChatGPT @OpenAI",
-            "summary": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun! / ",
-            "urls": [
-              "https://x.com/thsottiaux/status/2125299248782778588",
-              "https://x.com/thsottiaux/status/2125299436964479474"
-            ]
-          },
-          {
-            "author": "Boris Cherny",
-            "role": "Claude @anthropicai",
-            "summary": "Really excited about this one. MCP servers can now ship with their own skills, so Claude Code knows how to use them out of the box.",
-            "urls": [
-              "https://x.com/bcherny/status/2125292098165612585"
-            ]
-          },
-          {
-            "author": "Thariq",
-            "role": "at your service, formerly Claude Code @anthropicai",
-            "summary": "you have to be bad at it for a while",
-            "urls": [
-              "https://x.com/trq212/status/2125156290494353663"
-            ]
-          },
-          {
-            "author": "Amjad Masad",
-            "role": "ceo @replit. civilizationist",
-            "summary": "America can build the best frontier models and still lose the global AI race. Which is why Jensen’s return matters far beyond Nvidia. Governments around the world want sovereign AI: models they can run on their own soil… / Unlike say electricity, token demand grows in step functions as we find ways to put more compute to use on behalf of a single user. auto-complete -> chat -> agent -> long-running autonomous agents -> swarms Each harness…",
-            "urls": [
-              "https://x.com/amasad/status/2125353849057853876",
-              "https://x.com/amasad/status/2125287538911072753"
-            ]
-          },
-          {
-            "author": "Peter Steinberger",
-            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
-            "summary": "What a year this has been! Time to reflect and do a blog post over the holidays. OC is in a great place, we found a niche in prosumer and enterprise adoption. The multiplayer team feature is best in class. Shipping reli…",
-            "urls": [
-              "https://x.com/steipete/status/2125422797304549672"
-            ]
-          },
-          {
-            "author": "Peter Yang",
-            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
-            "summary": "I've been using Gemini 4 Neon and @antigravity all weekend and made a free video course on how you can get the most out of this combo. Some takeaways: 1. Orchestrator and /swarm are very useful for planning and building… / Also follow @adhidesign, the designer behind Antigravity and @_mohansolo, the new \"reset guy\" for Gemini :)",
-            "urls": [
-              "https://x.com/petergyang/status/2125246815884984398",
-              "https://x.com/petergyang/status/2125246828082057462"
-            ]
-          },
-          {
-            "author": "Guillermo Rauch",
-            "role": "@vercel CEO",
-            "summary": "The main reason  is a CLI (in this day and age!) is that it's a thin wrapper around 𝚕𝚒𝚋𝚏𝚡. The goal is to produce the smallest and most intelligent coding agent kernel, that's embeddable on any surface: browsers, s… / Good stuff",
-            "urls": [
-              "https://x.com/rauchg/status/2125320020666565096",
-              "https://x.com/rauchg/status/2125330925324300725"
-            ]
-          },
-          {
-            "author": "Garry Tan",
-            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
-            "summary": "YC is the YC for hard tech / Second, society hit a limit in its ability to absorb the tech socially. There are natural brakes on how much a knowledge work process or business process can change: people don’t like their cheese moved.",
-            "urls": [
-              "https://x.com/garrytan/status/2125258221946630432",
-              "https://x.com/garrytan/status/2125247972158193792"
-            ]
-          },
-          {
-            "author": "Aaron Levie",
-            "role": "ceo @box - your business lives in content. unleash it with AI",
-            "summary": "This wouldn’t have sounded possible a year ago, but it’s becoming much more reasonable now that you can get 10X output gains based on the latest in AI model and harness progress. The result is that teams within the same…",
-            "urls": [
-              "https://x.com/levie/status/2125442246543814686"
-            ]
-          },
-          {
-            "author": "Nikunj Kothari",
-            "role": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @…",
-            "summary": "2026 pitches in a nutshell.. App companies: He who owns the workflow controls the universe. Harness companies: He who puts the intelligence to work controls the universe. Inference companies: He who serves the intellige… / One of my favorite movies is Ratatouille, and this is a quote I think of a LOT.. “Not everyone can become a great artist, but a great artist can come from anywhere.” A good reminder to remember that generational talent…",
-            "urls": [
-              "https://x.com/nikunj/status/2125376105024758112",
-              "https://x.com/nikunj/status/2125270251491520702"
-            ]
-          }
-        ],
-        "official_blogs": [],
-        "podcasts": [
-          {
-            "source": "Unsupervised Learning",
-            "title": "Ep 98: China Expert on Jensen’s Return",
-            "summary": "Speaker 1 | 00:00 - 00:34 It's been a wild past few weeks in AI world with Jensen Huang out and now back in at NVIDIA. And there's been so many twists and turns to this story. I really wanted to dig into it on the podcast, an emergency episode with a good friend of the pod and personal friend Jordan Schneider from China Talk. Jordan is the perfect person to…",
-            "url": "https://www.youtube.com/watch?v=gkd5eOQGASU"
           }
         ]
       },
