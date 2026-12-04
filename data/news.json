@@ -1,7 +1,124 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "workflow": "follow-builders",
   "groups": [
+    {
+      "title": "AI Builders Digest",
+      "date": "2026-12-04",
+      "source": "follow-builders",
+      "source_url": "https://github.com/zarazhangrui/follow-builders",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 14,
+        "totalTweets": 32,
+        "blogPosts": 0,
+        "feedGeneratedAt": "2026-12-04T06:29:57.654Z"
+      },
+      "sections": {
+        "x_twitter": [
+          {
+            "author": "Claude",
+            "role": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Tal…",
+            "summary": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one. Available on all plans. Update the Claude app on your iPhone to get started. / Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US.",
+            "urls": [
+              "https://x.com/claudeai/status/2128507514912407674",
+              "https://x.com/claudeai/status/2128554320027066723"
+            ]
+          },
+          {
+            "author": "Thibault Sottiaux",
+            "role": "Codex & ChatGPT @OpenAI",
+            "summary": "My dot just confirmed that the reset is done / Actually, make it $1M. See you there.",
+            "urls": [
+              "https://x.com/thsottiaux/status/2128395632465576043",
+              "https://x.com/thsottiaux/status/2128718792188703039"
+            ]
+          },
+          {
+            "author": "Google Labs",
+            "role": "Google’s home for our latest AI tools and experiments.",
+            "summary": "🚨NEW EXPERIMENT 🚨 Meet Pillowfort: a new experimental game creation canvas built with and for game makers. Turn an idea or your own sketches into playable, remixable 2D & 3D games with hands-on control at every step.… / We want to play your games! Here's your challenge: build a game around navigating the holiday chaos and drop your Pillowfort link in the replies. We'll playtest as many as we can, and shoutout some of our favorites (tha…",
+            "urls": [
+              "https://x.com/GoogleLabs/status/2128554301614420249",
+              "https://x.com/GoogleLabs/status/2128600927053758801"
+            ]
+          },
+          {
+            "author": "Guillermo Rauch",
+            "role": "@vercel CEO",
+            "summary": "I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies. Also built and open sourced  to check your post-quantum web readiness. / We're testing the rollout of P-384 certificates on Vercel CDN.  now scores 96/100 on  the most post-quantum-ready you can be today 😉 What is P-384? A stronger 384-bit elliptic curve (up from P-256 and RSA-2048) that al…",
+            "urls": [
+              "https://x.com/rauchg/status/2128588951602811012",
+              "https://x.com/rauchg/status/2128619417483592118"
+            ]
+          },
+          {
+            "author": "Amjad Masad",
+            "role": "ceo @replit. civilizationist",
+            "summary": "Replit-hosted apps now come with post-quantum encryption by default. / Replit users are starting to put Agent to work on week-long projects and are seeing great success. AI now feels like a true teammate.",
+            "urls": [
+              "https://x.com/amasad/status/2128710373033619560",
+              "https://x.com/amasad/status/2128602747851116555"
+            ]
+          },
+          {
+            "author": "Garry Tan",
+            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
+            "summary": "This is Jackie Fielder’s fault / Many such stories at YC Demo Day There is no more powerful way to raise your seed round than this",
+            "urls": [
+              "https://x.com/garrytan/status/2128571248452260234",
+              "https://x.com/garrytan/status/2128558708741525776"
+            ]
+          },
+          {
+            "author": "Nikunj Kothari",
+            "role": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @…",
+            "summary": "This happens so often that I’m compelled to share it here.. Founder: our ARR is xM (or xxM) Me: Incredible progress. How much revenue hit the bank last month? Mostly trying to understand contracted vs live. Founder: I’l… / It IS wild to me that 4% of all businesses using @tryramp (?) use Railway.. Next year, we get these numbers way way up. Kudos to the incredible team 👏",
+            "urls": [
+              "https://x.com/nikunj/status/2128534336895111609",
+              "https://x.com/nikunj/status/2128648091540865518"
+            ]
+          },
+          {
+            "author": "Aaron Levie",
+            "role": "ceo @box - your business lives in content. unleash it with AI",
+            "summary": "Every enterprise should assume this is about to be a very big deal. Time to move to post-quantum. / Lots of work still left to do, but we’re accelerating our move to post-quantum security at Box.",
+            "urls": [
+              "https://x.com/levie/status/2128393047834816869",
+              "https://x.com/levie/status/2128654817367363949"
+            ]
+          },
+          {
+            "author": "Nan Yu",
+            "role": "codex @openai. prev @linear",
+            "summary": "uh-oh / 3-timer here",
+            "urls": [
+              "https://x.com/thenanyu/status/2128621372033339544",
+              "https://x.com/thenanyu/status/2128662615358611567"
+            ]
+          },
+          {
+            "author": "Swyx",
+            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
+            "summary": "🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR. We got Lauren and @mattyp at AI Engineer CODE to show us what happens when ever… / not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, and 3) model/product reviews  full plan coming but we need talented writ…",
+            "urls": [
+              "https://x.com/swyx/status/2128724609763877013",
+              "https://x.com/swyx/status/2128659841426325550"
+            ]
+          }
+        ],
+        "official_blogs": [],
+        "podcasts": [
+          {
+            "source": "Latent Space",
+            "title": "Deep Dive on Grok Bot 1.0",
+            "summary": "We shipped 11,000 pull requests last month. That does not mean we have 11,000 new features If I didn't have this thing for like a week, I'd be cooked, you know? Like today I'm at AIE. Uh, my bot's attending my meetings for me. I can barely get two bots to talk to each other and be coherent, right? All right. Hey, go chat with Ian's bot and figure this out a…",
+            "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg"
+          }
+        ]
+      },
+      "errors": []
+    },
     {
       "title": "AI Builders Digest",
       "date": "2026-12-03",
@@ -674,118 +791,6 @@
             "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
             "summary": "And I, um, don't even really feel like I'm bottlenecked by intelligence maybe. Like, maybe I'm bottlenecked by ambition. Like, maybe if I had like a, a larger thing. AI is both, uh, like a industrial revolution and a renaissance, you know? Do we want the model to truly improve itself completely headlessly? It's like not clear to me that, um, this will even…",
             "url": "https://www.youtube.com/watch?v=Qe9d9dWyED0"
-          }
-        ]
-      },
-      "errors": []
-    },
-    {
-      "title": "AI Builders Digest",
-      "date": "2026-11-26",
-      "source": "follow-builders",
-      "source_url": "https://github.com/zarazhangrui/follow-builders",
-      "stats": {
-        "podcastEpisodes": 1,
-        "xBuilders": 21,
-        "totalTweets": 42,
-        "blogPosts": 0,
-        "feedGeneratedAt": "2026-11-26T06:30:27.231Z"
-      },
-      "sections": {
-        "x_twitter": [
-          {
-            "author": "Thariq",
-            "role": "at your service @openai, formerly Claude Code @anthropicai",
-            "summary": "I've joined OpenAI! I'm very proud of my time at Anthropic, and I'll continue to root for my former colleagues. Both companies have important roles to play in the future. There is a tremendous amount of work ahead of us… / probably a good time to come clean and say I'm level 5 in WoW",
-            "urls": [
-              "https://x.com/trq212/status/2125675533761671405",
-              "https://x.com/trq212/status/2125680562677653743"
-            ]
-          },
-          {
-            "author": "Sam Altman",
-            "role": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-            "summary": "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers. Stronger privacy protections will make frontier AI useful for a lot more work, and busine… / I don't think I'd heard the word \"hyperstitioning\" before, but it's a good one.",
-            "urls": [
-              "https://x.com/sama/status/2125638790593274259",
-              "https://x.com/sama/status/2125639418849714280"
-            ]
-          },
-          {
-            "author": "Thibault Sottiaux",
-            "role": "Codex & ChatGPT @OpenAI",
-            "summary": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. We’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to la…",
-            "urls": [
-              "https://x.com/thsottiaux/status/2125784147889393806"
-            ]
-          },
-          {
-            "author": "Andrej Karpathy",
-            "summary": "I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded and parse a ton of public data and 7 hours and 45K lines of code later... it works :) - 31 real data sources inclu…",
-            "urls": [
-              "https://x.com/karpathy/status/2125779541952246039"
-            ]
-          },
-          {
-            "author": "Garry Tan",
-            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
-            "summary": "I think this clip of Nick Bostrom is quite under-appreciated He inverts “if anyone builds it everyone dies” to “if nobody builds it everyone dies” and posits superintelligence as poised to extend lives to 1200 to 1400 y… / Median growth is 10x Look at this stat and tell me AI is not helping new startups grow faster than they ever have",
-            "urls": [
-              "https://x.com/garrytan/status/2125580632814412155",
-              "https://x.com/garrytan/status/2125592156027101584"
-            ]
-          },
-          {
-            "author": "Guillermo Rauch",
-            "role": "@vercel CEO",
-            "summary": "𝚕𝚜𝚡: Finder in the terminal. One-shotted with fx and Gemini Neon + DeepSeek subagents⁰. I instructed fx to use the Kitty graphics protocol¹ and build inline and interactive modes. It implemented CLI Quick Look of its… / We made workflows 10x faster again. Generally speaking, workflows were plenty fast already! For harness durability (@eve, libfx, pi, opencode…), this is a big deal, as it crushes latency in between turns. Upgrade to 𝚠\ud835…",
-            "urls": [
-              "https://x.com/rauchg/status/2125482861033824410",
-              "https://x.com/rauchg/status/2125685667833520237"
-            ]
-          },
-          {
-            "author": "Josh Woodward",
-            "role": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-            "summary": "📈 @GeminiApp on a roll right now! People are putting it to work to finish all kinds of tasks. Share some of your favorites! / Gemini does local voices and local accents, just added 66 more, def check out 🇺🇸 🇬🇧 🇮🇳 🇮🇩 🇰🇷 🇧🇷",
-            "urls": [
-              "https://x.com/joshwoodward/status/2125740026915152382",
-              "https://x.com/joshwoodward/status/2125641468421546107"
-            ]
-          },
-          {
-            "author": "Peter Steinberger",
-            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
-            "summary": "huh, so Google finally built an MCP and is now forbidding clis like gog unless you pay them more? classy",
-            "urls": [
-              "https://x.com/steipete/status/2125654555262431248"
-            ]
-          },
-          {
-            "author": "Amjad Masad",
-            "role": "ceo @replit. civilizationist",
-            "summary": "Large scale software migration is now viable provided you can verify the results. This is exceptionally important given the aging software systems running critical infrastructure.",
-            "urls": [
-              "https://x.com/amasad/status/2125664998454366305"
-            ]
-          },
-          {
-            "author": "Zara Zhang",
-            "role": "Builder. Harvard’17. Instagram:  YouTube:  GitHub:",
-            "summary": "Agreed; I made many tools for myself but I ended up using most of them for just a couple weeks and then stopped... Making high-retention software is a difficult craft in general; it's hard even if you're building for yo… / I'm surprised to see that my Frontend Slides skill has kept growing (now at 32k stars on GitHub) organically even though I haven't talked about it for months. I thought the growing capabilities of the coding agents woul…",
-            "urls": [
-              "https://x.com/zarazhangrui/status/2125478799387275571",
-              "https://x.com/zarazhangrui/status/2125649866902868355"
-            ]
-          }
-        ],
-        "official_blogs": [],
-        "podcasts": [
-          {
-            "source": "Training Data",
-            "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
-            "summary": "Speaker 1 | 00:00 - 00:22 Please join me in a round of applause for Noam and Alfred. Hey, Noam. Thank you for coming. It's been a rainy day, and this is this is actually all because of you, because you started studying poker for a while. You and I talked a little bit about your research before you went to OpenAI. Speaker 1 | 00:22 - 00:35 You went from stud…",
-            "url": "https://www.youtube.com/watch?v=tRaFbDFBl_A"
           }
         ]
       },
