@@ -1,7 +1,120 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "workflow": "follow-builders",
   "groups": [
+    {
+      "title": "AI Builders Digest",
+      "date": "2026-12-06",
+      "source": "follow-builders",
+      "source_url": "https://github.com/zarazhangrui/follow-builders",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 11,
+        "totalTweets": 22,
+        "blogPosts": 0,
+        "feedGeneratedAt": "2026-12-06T06:28:02.738Z"
+      },
+      "sections": {
+        "x_twitter": [
+          {
+            "author": "Sam Altman",
+            "role": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+            "summary": "Very much appreciate this from Anthropic! / This is an interesting phenomenon:",
+            "urls": [
+              "https://x.com/sama/status/2129286759980941733",
+              "https://x.com/sama/status/2129287327281508447"
+            ]
+          },
+          {
+            "author": "Peter Steinberger",
+            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
+            "summary": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. / You can share your location to your dot via iMessage. Combine this with  and my dot now plays dj anytime I go to the gym.",
+            "urls": [
+              "https://x.com/steipete/status/2129344796506657146",
+              "https://x.com/steipete/status/2129331569391550546"
+            ]
+          },
+          {
+            "author": "Garry Tan",
+            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
+            "summary": "I would consider this a real canary for true ASI / Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling",
+            "urls": [
+              "https://x.com/garrytan/status/2129401771231785389",
+              "https://x.com/garrytan/status/2129401196611793354"
+            ]
+          },
+          {
+            "author": "Guillermo Rauch",
+            "role": "@vercel CEO",
+            "summary": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening! / has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product…",
+            "urls": [
+              "https://x.com/rauchg/status/2129347953827668189",
+              "https://x.com/rauchg/status/2129406860239520128"
+            ]
+          },
+          {
+            "author": "Josh Woodward",
+            "role": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+            "summary": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision. Over time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cu…",
+            "urls": [
+              "https://x.com/joshwoodward/status/2129386299610267982"
+            ]
+          },
+          {
+            "author": "Amanda Askell",
+            "role": "Philosopher & ethicist trying to make AI be good @AnthropicAI. Personal account. All…",
+            "summary": "I've been heads down for a bit, what did I miss?",
+            "urls": [
+              "https://x.com/AmandaAskell/status/2129255966562722047"
+            ]
+          },
+          {
+            "author": "Peter Yang",
+            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
+            "summary": "Hope his attackers rot in jail / Common sense steps that the US should take in the short term: 1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a shor…",
+            "urls": [
+              "https://x.com/petergyang/status/2129102952338260449",
+              "https://x.com/petergyang/status/2129282978430001171"
+            ]
+          },
+          {
+            "author": "Aditya Agarwal",
+            "role": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbo…",
+            "summary": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? It is fresher, more flavorful and feels like a better fit for in-the-air food. The quality difference is huge!",
+            "urls": [
+              "https://x.com/adityaag/status/2129159307354931521"
+            ]
+          },
+          {
+            "author": "Amjad Masad",
+            "role": "ceo @replit. civilizationist",
+            "summary": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis",
+            "urls": [
+              "https://x.com/amasad/status/2129380162903130561"
+            ]
+          },
+          {
+            "author": "Matt Turck",
+            "role": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Lands…",
+            "summary": "Turns out “irrelevant” France actually produces incredible missiles / American AI, Chinese Roots? Who is distilling whom - @natolambert",
+            "urls": [
+              "https://x.com/mattturck/status/2129257899452948713",
+              "https://x.com/mattturck/status/2129334177736904812"
+            ]
+          }
+        ],
+        "official_blogs": [],
+        "podcasts": [
+          {
+            "source": "AI & I by Every",
+            "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+            "summary": "Now there's new things we have to think about, which is like the product still has to be an idea. It still has to have a vision. It still has to have edges. It still has to be a complete idea. And now that everyone can throw things in the mix, it's very easy for things to sprawl. And you almost get suburban sprawl in your product. And you got to be careful…",
+            "url": "https://www.youtube.com/watch?v=8EVMh017XPk"
+          }
+        ]
+      },
+      "errors": []
+    },
     {
       "title": "AI Builders Digest",
       "date": "2026-12-05",
@@ -681,120 +794,6 @@
             "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
             "summary": "We have a, a company data set of 40 million companies. You can imagine just asking a question like, \"Is this customer a good fit for my product or service?\" And you could run that across every company in the world, and it comes out to, I think, around 1,500 bucks. Our users hate our model selector. I think most, most customers, like, don't wanna see it. Lik…",
             "url": "https://www.youtube.com/watch?v=qjPcaZf_plo"
-          }
-        ]
-      },
-      "errors": []
-    },
-    {
-      "title": "AI Builders Digest",
-      "date": "2026-11-28",
-      "source": "follow-builders",
-      "source_url": "https://github.com/zarazhangrui/follow-builders",
-      "stats": {
-        "podcastEpisodes": 1,
-        "xBuilders": 10,
-        "totalTweets": 22,
-        "blogPosts": 0,
-        "feedGeneratedAt": "2026-11-28T06:27:35.385Z"
-      },
-      "sections": {
-        "x_twitter": [
-          {
-            "author": "Thariq",
-            "role": "at your service @openai, formerly Claude Code @anthropicai",
-            "summary": "Models should be scored more like an RPG stat sheet than a leaderboard. / for example I asked both Claude (left) and Codex (right) to generate images for this tweet Claude's looks better and has thought about the problem ore (+creativity, +endurance) but Codex sticks to the spirit of what I w…",
-            "urls": [
-              "https://x.com/trq212/status/2126386932989210714",
-              "https://x.com/trq212/status/2126386934918651919"
-            ]
-          },
-          {
-            "author": "Ryo Lu",
-            "role": "Designed @Cursor_ai, @NotionHQ, @Stripe, built startups. I make a world where anyone…",
-            "summary": "the race is not inevitable last year was fun. the models weren't that good yet, so i had to care about every detail. i pushed each thing until it had my thoughts and my designs. the tool helped. i did the driving. now t… / ",
-            "urls": [
-              "https://x.com/ryolu_/status/2126382660780167304",
-              "https://x.com/ryolu_/status/2126382726400123137"
-            ]
-          },
-          {
-            "author": "Nikunj Kothari",
-            "role": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @…",
-            "summary": "The greatest tragedy right now in Silicon Valley that NO one wants to talk about is how some startups are \"reselling\" compute and calling it revenue.. not inference, just straight up selling compute to other companies.… / If I was a journalist posting revenue numbers from “hot” startups, this is the number one question I’d ask. But then I won’t have a job anymore since no one is a) incentivized to give this to me and b) ever want to talk…",
-            "urls": [
-              "https://x.com/nikunj/status/2126326428522442812",
-              "https://x.com/nikunj/status/2126422715905311210"
-            ]
-          },
-          {
-            "author": "Guillermo Rauch",
-            "role": "@vercel CEO",
-            "summary": "Everyday is breakthrough day / I love asking agents to investigate and describe the never-seen-before simulated universe they're in.",
-            "urls": [
-              "https://x.com/rauchg/status/2126503317786530105",
-              "https://x.com/rauchg/status/2126416639344472142"
-            ]
-          },
-          {
-            "author": "Aaron Levie",
-            "role": "ceo @box - your business lives in content. unleash it with AI",
-            "summary": "This is the diffusion challenge and opportunity in a nutshell. Most people will probably get stuck with the use-cases that initially wowed them with AI, and have little incentive to move onto the next thing that will un…",
-            "urls": [
-              "https://x.com/levie/status/2126389098227376238"
-            ]
-          },
-          {
-            "author": "Dan Shipper",
-            "role": "ceo @every | the only subscription you need to stay at the edge of AI",
-            "summary": "if you like me have looked at the exponential increase in AI capabilities you see in graphs with awe, fear, and foreboding I wrote about why they’re an effective way to measure AI capabilities in a lab. And why they’re…",
-            "urls": [
-              "https://x.com/danshipper/status/2126397711033438535"
-            ]
-          },
-          {
-            "author": "Peter Yang",
-            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
-            "summary": "GTA 6: Lucia is a much better character than Jason. Jason is boring as hell and feels like he was meant to be a player avatar. / I have to confess that instead of turkey we had wagyu hotpot for Thanksgiving. It was delicious. (eating the leftovers now)",
-            "urls": [
-              "https://x.com/petergyang/status/2126483723759882600",
-              "https://x.com/petergyang/status/2126494096793760032"
-            ]
-          },
-          {
-            "author": "Swyx",
-            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
-            "summary": "worthwhile talk on whats going on with the neolab reinventions / @michellechen",
-            "urls": [
-              "https://x.com/swyx/status/2126528882262348003",
-              "https://x.com/swyx/status/2126528949073453544"
-            ]
-          },
-          {
-            "author": "Nan Yu",
-            "role": "codex @openai. prev @linear",
-            "summary": "you met me at a very chinese time in my life / I wish the larping would stop",
-            "urls": [
-              "https://x.com/thenanyu/status/2126404412604334391",
-              "https://x.com/thenanyu/status/2126468550437261706"
-            ]
-          },
-          {
-            "author": "Matt Turck",
-            "role": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Lands…",
-            "summary": "It’s really quite obvious why agents will accelerate the economy. Thanksgiving, without agents: food coma, watch Netflix, some work, too tired Thanksgiving, with agents: that, plus email a bunch of electricians for that…",
-            "urls": [
-              "https://x.com/mattturck/status/2126477464947892367"
-            ]
-          }
-        ],
-        "official_blogs": [],
-        "podcasts": [
-          {
-            "source": "Latent Space",
-            "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-            "summary": "But if you make them too hard, they become evals. [laughs] Right? Uh, and if you make them too easy, they're, they're worthless. So you need to make them just hard enough that they're a few steps away from what the model can do today, so they're trainable, and efficiently trainable. [upbeat music] Okay, we're here at AIE Code. First podcast of the day, uh,…",
-            "url": "https://www.youtube.com/@LatentSpacePod"
           }
         ]
       },
