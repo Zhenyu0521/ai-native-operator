@@ -1,7 +1,121 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "workflow": "follow-builders",
   "groups": [
+    {
+      "title": "AI Builders Digest",
+      "date": "2026-12-08",
+      "source": "follow-builders",
+      "source_url": "https://github.com/zarazhangrui/follow-builders",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 12,
+        "totalTweets": 26,
+        "blogPosts": 0,
+        "feedGeneratedAt": "2026-12-08T06:29:59.057Z"
+      },
+      "sections": {
+        "x_twitter": [
+          {
+            "author": "Josh Woodward",
+            "role": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+            "summary": "Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :) / Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand's colors and f…",
+            "urls": [
+              "https://x.com/joshwoodward/status/2129985085416042684",
+              "https://x.com/joshwoodward/status/2130022205451026576"
+            ]
+          },
+          {
+            "author": "Guillermo Rauch",
+            "role": "@vercel CEO",
+            "summary": "Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined / I was going to post a “request for startups” for agents that build autonomous companies. But they’re already here. The future is happening so fast 😊",
+            "urls": [
+              "https://x.com/rauchg/status/2129983256737259716",
+              "https://x.com/rauchg/status/2130009338416951585"
+            ]
+          },
+          {
+            "author": "Peter Yang",
+            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
+            "summary": "Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he was already down. Honestly am still angry about this. / \"We will never hire a thousand people.\" From @jsnnsa at @spawn: \"This is mostly because agents can now do about a thousand people's worth of work. In 2024, when I started Spawn, I tweeted something like, I think it's po…",
+            "urls": [
+              "https://x.com/petergyang/status/2130132842059534504",
+              "https://x.com/petergyang/status/2130105107627102466"
+            ]
+          },
+          {
+            "author": "Google Labs",
+            "role": "Google’s home for our latest AI tools and experiments.",
+            "summary": "Turn your camera roll into promotional videos for your business 🤯 Starting today, Pomelli is adding THREE new video formats: —Multi-scene promo videos —Highlight reels —Hands-on product demos Try it today:",
+            "urls": [
+              "https://x.com/GoogleLabs/status/2129999575306187070"
+            ]
+          },
+          {
+            "author": "Garry Tan",
+            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
+            "summary": "AI has real world benefits and we are seeing it in healthcare now Just scratching the surface / AI means if you can talk, you can build",
+            "urls": [
+              "https://x.com/garrytan/status/2129937329930518559",
+              "https://x.com/garrytan/status/2130125584378528197"
+            ]
+          },
+          {
+            "author": "Ryo Lu",
+            "role": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyo…",
+            "summary": "went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance watch on YouTub… / how about high density UI… on a phone? ryOS now available on the App Store",
+            "urls": [
+              "https://x.com/ryolu_/status/2129929845006303729",
+              "https://x.com/ryolu_/status/2129983077518922230"
+            ]
+          },
+          {
+            "author": "Amjad Masad",
+            "role": "ceo @replit. civilizationist",
+            "summary": "In 1956, the year AI was established as a field, the first major application was an automated theorem prover. Bertrand Russell, who had spent a decade working on Principia Mathematica, loved it and predicted that “every… / Enterprise Vibe Coding with Replit is #1 business best seller in one of Japan’s largest bookstores.",
+            "urls": [
+              "https://x.com/amasad/status/2129955003079250084",
+              "https://x.com/amasad/status/2130021644710396273"
+            ]
+          },
+          {
+            "author": "Swyx",
+            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
+            "summary": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart from @petergostev meanwhile @_mohansolo now reports 5m antigravity users,… / basically how @ScottWu46 recruits avengers",
+            "urls": [
+              "https://x.com/swyx/status/2130149628951793938",
+              "https://x.com/swyx/status/2130162035245937082"
+            ]
+          },
+          {
+            "author": "Aditya Agarwal",
+            "role": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbo…",
+            "summary": "Give this kid a Fields Medal already.",
+            "urls": [
+              "https://x.com/adityaag/status/2130122426575204644"
+            ]
+          },
+          {
+            "author": "Aaron Levie",
+            "role": "ceo @box - your business lives in content. unleash it with AI",
+            "summary": "Context is everything for agents, and will entirely determine whether companies can actually get real leverage from AI or not. If people need access to right data to be productive, agents need it 100X more. Knowledge ma…",
+            "urls": [
+              "https://x.com/levie/status/2130181274728046692"
+            ]
+          }
+        ],
+        "official_blogs": [],
+        "podcasts": [
+          {
+            "source": "Latent Space",
+            "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+            "summary": "Maybe last year, the kind of like dominant approach to training a robot, uh, to replicate or learn a task from demonstration was, uh, a teleoperation. You had a lot of companies raising a lot of money to create a sort of like teleoperation farms, where you have people with like joysticks or controllers, right? That then teleoperate a robot next to them to m…",
+            "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ"
+          }
+        ]
+      },
+      "errors": []
+    },
     {
       "title": "AI Builders Digest",
       "date": "2026-12-06",
@@ -681,119 +795,6 @@
             "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
             "summary": "So you can go brain dead, right? And, you know, this happens, like people fall in some ice and, you know, like their brain will basically stop having any electrical activity for several minutes. But then they're revived in some fortunate cases, right? And they're basically the same person. You know, this is kind of a very extreme experiment which tells you,…",
             "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0"
-          }
-        ]
-      },
-      "errors": []
-    },
-    {
-      "title": "AI Builders Digest",
-      "date": "2026-11-29",
-      "source": "follow-builders",
-      "source_url": "https://github.com/zarazhangrui/follow-builders",
-      "stats": {
-        "podcastEpisodes": 1,
-        "xBuilders": 10,
-        "totalTweets": 20,
-        "blogPosts": 0,
-        "feedGeneratedAt": "2026-11-29T06:28:12.954Z"
-      },
-      "sections": {
-        "x_twitter": [
-          {
-            "author": "Thariq",
-            "role": "at your service @openai, formerly Claude Code @anthropicai",
-            "summary": "The margin of error we give AIs is 100x less than that of a human. A single waymo crash will be in the news. A coding agent has to ask for your decision 5x loudly, despite you ignoring it and not reading the code over a… / This is a key part of the intelligence explosion. The models have been smarter than me for over a year, but they will need to be much much smarter than me at everything to do all of my current job.",
-            "urls": [
-              "https://x.com/trq212/status/2126714525894533192",
-              "https://x.com/trq212/status/2126714527873991069"
-            ]
-          },
-          {
-            "author": "Amjad Masad",
-            "role": "ceo @replit. civilizationist",
-            "summary": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad. I hope this is some weird artifact of safety training and not some intentional design decision. / Update from Edwin at Anthropic:",
-            "urls": [
-              "https://x.com/amasad/status/2126732153560170710",
-              "https://x.com/amasad/status/2126858681723887988"
-            ]
-          },
-          {
-            "author": "Peter Yang",
-            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
-            "summary": "What is the new business model for software? Especially something that a solopreneur / bootstrapper can build. Selling a subscription behind some website or app with a login and a database doesn't work anymore (at least… / .@PaulSolt has been testing GPT 6.2 the most out of everyone I follow. I admire his persistence. I tried to use it again too last night. Unfortunately, 6.2 is still lazy and doesn't follow through. I think it's a degrad…",
-            "urls": [
-              "https://x.com/petergyang/status/2126744236087468258",
-              "https://x.com/petergyang/status/2126748772466298885"
-            ]
-          },
-          {
-            "author": "Aaron Levie",
-            "role": "ceo @box - your business lives in content. unleash it with AI",
-            "summary": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating at…",
-            "urls": [
-              "https://x.com/levie/status/2126799282208710821"
-            ]
-          },
-          {
-            "author": "Nikunj Kothari",
-            "role": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @…",
-            "summary": "Read through the SALP letter last night and worked with Claude to paint the most salient points into a deck 🎨 / Hope you got out today ✌️",
-            "urls": [
-              "https://x.com/nikunj/status/2126703532082639356",
-              "https://x.com/nikunj/status/2126833887896887591"
-            ]
-          },
-          {
-            "author": "Nan Yu",
-            "role": "codex @openai. prev @linear",
-            "summary": "A trillion dollars of capital investment for this / Every couple of months I unhide the \"for you\" tab on this site, get a minor brain hemorrhage, and go back to chronological following-only. It was good once during @nikitabier's reign but sadly that time has ended",
-            "urls": [
-              "https://x.com/thenanyu/status/2126814733441589457",
-              "https://x.com/thenanyu/status/2126838891537944830"
-            ]
-          },
-          {
-            "author": "Swyx",
-            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
-            "summary": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brown… / feed back here  and his talk here  love what detail they were able to share!",
-            "urls": [
-              "https://x.com/swyx/status/2126892227586863557",
-              "https://x.com/swyx/status/2126821295296036897"
-            ]
-          },
-          {
-            "author": "Garry Tan",
-            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
-            "summary": "YC is already this ✌️",
-            "urls": [
-              "https://x.com/garrytan/status/2126917621669101575"
-            ]
-          },
-          {
-            "author": "Matt Turck",
-            "role": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Lands…",
-            "summary": "Best hope for France’s next president. Not perfect but no-nonsense and liberal in the right ways. Let’s go.",
-            "urls": [
-              "https://x.com/mattturck/status/2126711130697703808"
-            ]
-          },
-          {
-            "author": "Dan Shipper",
-            "role": "ceo @every | the only subscription you need to stay at the edge of AI",
-            "summary": "agree",
-            "urls": [
-              "https://x.com/danshipper/status/2126858909289947276"
-            ]
-          }
-        ],
-        "official_blogs": [],
-        "podcasts": [
-          {
-            "source": "Latent Space",
-            "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-            "summary": "We have a, a company data set of 40 million companies. You can imagine just asking a question like, \"Is this customer a good fit for my product or service?\" And you could run that across every company in the world, and it comes out to, I think, around 1,500 bucks. Our users hate our model selector. I think most, most customers, like, don't wanna see it. Lik…",
-            "url": "https://www.youtube.com/watch?v=qjPcaZf_plo"
           }
         ]
       },
