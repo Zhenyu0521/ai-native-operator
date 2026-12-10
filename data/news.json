@@ -1,7 +1,120 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "workflow": "follow-builders",
   "groups": [
+    {
+      "title": "AI Builders Digest",
+      "date": "2026-12-10",
+      "source": "follow-builders",
+      "source_url": "https://github.com/zarazhangrui/follow-builders",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 15,
+        "totalTweets": 30,
+        "blogPosts": 0,
+        "feedGeneratedAt": "2026-12-10T06:36:18.058Z"
+      },
+      "sections": {
+        "x_twitter": [
+          {
+            "author": "Claude",
+            "role": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Tal…",
+            "summary": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version. Companies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one. In beta on… / The public page has ideas from Anthropic and other creators, like a card your whole team can sign, or a garden that grows when a teammate gets a shout-out in Slack. Browse without logging in:  The public page isn't avai…",
+            "urls": [
+              "https://x.com/claudeai/status/2130738235211129256",
+              "https://x.com/claudeai/status/2130738238063354047"
+            ]
+          },
+          {
+            "author": "Peter Steinberger",
+            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
+            "summary": "Kudos to the Google AI folks for opening up their sub!! / My agent usually finds and recommends a different vendor and just gets it done. Their loss.",
+            "urls": [
+              "https://x.com/steipete/status/2130803316179484681",
+              "https://x.com/steipete/status/2130723997281403093"
+            ]
+          },
+          {
+            "author": "Garry Tan",
+            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
+            "summary": "It's not fashionable in media circles to cover crimes against Asian-Americans. SF Bay Area legacy media is notorious for this even though we are a large minority of the population. Our safety and our lives are not a mat… / Every startup might need to roll on a new skunk works AI team to disrupt its own codebase every 18 months",
+            "urls": [
+              "https://x.com/garrytan/status/2130826530112864439",
+              "https://x.com/garrytan/status/2130828309609255196"
+            ]
+          },
+          {
+            "author": "Amanda Askell",
+            "role": "Philosopher & ethicist trying to make AI be good @AnthropicAI. Personal account. All…",
+            "summary": "I think we should jointly agree to a moratorium on all personal and interpersonal problems until this whole AI thing is sorted.",
+            "urls": [
+              "https://x.com/AmandaAskell/status/2130754218630041755"
+            ]
+          },
+          {
+            "author": "Boris Cherny",
+            "role": "Claude @anthropicai",
+            "summary": "In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn't believe it worked. I wrote about that sandwich, my grandfather's punch cards, and where I think AI is headed for th…",
+            "urls": [
+              "https://x.com/bcherny/status/2130776914809979363"
+            ]
+          },
+          {
+            "author": "Guillermo Rauch",
+            "role": "@vercel CEO",
+            "summary": " Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027. After that date, Apple devices trying to visit affected websites (or connect fro… / Excited to partner with @GoogleAI to bring, quite literally, the best AI available today to  Bring your Google AI Ultra subscription: ① curl -fsSL  | bash ② Run /𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛",
+            "urls": [
+              "https://x.com/rauchg/status/2130844732251324793",
+              "https://x.com/rauchg/status/2130797506183467454"
+            ]
+          },
+          {
+            "author": "Ryo Lu",
+            "role": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyo…",
+            "summary": "custom views are now in Notion! i prototyped this back in 2024 with Cursor and Claude 3.5. defining your own views with code was one of the last missing lego blocks in the Notion universe. long overdue, glad it’s here 💛",
+            "urls": [
+              "https://x.com/ryolu_/status/2130575864945602692"
+            ]
+          },
+          {
+            "author": "Swyx",
+            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
+            "summary": "you think you know what visual perception is and then you see the vision banana examples here where you could honestly make a case for either direction (and more; as open ended as intelligence is) / There's been a big Apple podcasts algo update recently that reranks pods by listening patterns and completion rates - they recently took down their page prioritizing \"new follows\" which were gamed to shit. This cleared…",
+            "urls": [
+              "https://x.com/swyx/status/2130672517320949942",
+              "https://x.com/swyx/status/2130639720166404205"
+            ]
+          },
+          {
+            "author": "Josh Woodward",
+            "role": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+            "summary": "This is crazy",
+            "urls": [
+              "https://x.com/joshwoodward/status/2130769342522638603"
+            ]
+          },
+          {
+            "author": "Peter Yang",
+            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
+            "summary": "The bottleneck for product development now isn't code, it's human attention. I think there's been too much focus on shipping 1,000+ PRs and (yes) software factories. I love how @karrisaarinen's Orbit keynote focuses ins… / Here's my Claude profile with all 5 artifacts that I built over the weekend:  1. Dynamic slides Create and edit beautiful HTML slides that look better than PowerPoint  2. 3D greeting card Send a 3D holiday card to your…",
+            "urls": [
+              "https://x.com/petergyang/status/2130828048664871185",
+              "https://x.com/petergyang/status/2130769744773132656"
+            ]
+          }
+        ],
+        "official_blogs": [],
+        "podcasts": [
+          {
+            "source": "AI & I by Every",
+            "title": "Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In",
+            "summary": "Hey, welcome to the Every Podcast. I'm Natalia Quintero, and this week, are we in an AI bubble? Will England, who runs an $18 billion hedge fund called Walleye Capital, says we expect to spend 3.5% of GDP over the next five years on this build-out. That's more than we spent on highways and electricity. At Thesis, I asked him and Sequoia's Lauren Reeder wher…",
+            "url": "https://www.youtube.com/watch?v=qnMXWDf4_lQ"
+          }
+        ]
+      },
+      "errors": []
+    },
     {
       "title": "AI Builders Digest",
       "date": "2026-12-09",
@@ -682,121 +795,6 @@
             "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
             "summary": "Is biology is more complicated than human thought. How do you have taste in picking the right model? And I, I think that's like the billion-dollar question. Like, if I had depression in a dish, depression will be solved, right? You just do a CRISPR library on like that. It's just not true, right? There's a complexity of that disease that's kind of more emer…",
             "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo"
-          }
-        ]
-      },
-      "errors": []
-    },
-    {
-      "title": "AI Builders Digest",
-      "date": "2026-12-02",
-      "source": "follow-builders",
-      "source_url": "https://github.com/zarazhangrui/follow-builders",
-      "stats": {
-        "podcastEpisodes": 1,
-        "xBuilders": 13,
-        "totalTweets": 32,
-        "blogPosts": 0,
-        "feedGeneratedAt": "2026-12-02T06:39:27.833Z"
-      },
-      "sections": {
-        "x_twitter": [
-          {
-            "author": "Thibault Sottiaux",
-            "role": "Codex & ChatGPT @OpenAI",
-            "summary": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
-            "urls": [
-              "https://x.com/thsottiaux/status/2127987172976529572"
-            ]
-          },
-          {
-            "author": "Amjad Masad",
-            "role": "ceo @replit. civilizationist",
-            "summary": "United at last / Amazon is the most China-coded US tech company. Diffusion above all else, relentless cost optimization, and monetization through infrastructure. Getting into the open-weight model game makes perfect sense.",
-            "urls": [
-              "https://x.com/amasad/status/2127913287253942485",
-              "https://x.com/amasad/status/2127942418897191188"
-            ]
-          },
-          {
-            "author": "Thariq",
-            "role": "at your service @openai, formerly Claude Code @anthropicai",
-            "summary": "I think a similar dynamic applies to building/coding. You can have an idea, but until you sit down to actually tease it apart and understand the tensions in that idea and how different audiences want different things, y… / This is why what I put in my Agents.MD now is not like specific instructions anymore, but the philosophy and core ideas of what I'm building, so that when agents do need to make design decisions on my behalf, they under…",
-            "urls": [
-              "https://x.com/trq212/status/2127804889002566007",
-              "https://x.com/trq212/status/2127804892097994848"
-            ]
-          },
-          {
-            "author": "Garry Tan",
-            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
-            "summary": "Gemini Neon is A+++ / I coined the term Little Tech in 2022 and it's more important now than ever that we keep innovation and new startups *possible* How? Fair access to: frontier models app stores ad networks search engines agent recommenda…",
-            "urls": [
-              "https://x.com/garrytan/status/2127914838685061517",
-              "https://x.com/garrytan/status/2127922763222622336"
-            ]
-          },
-          {
-            "author": "Guillermo Rauch",
-            "role": "@vercel CEO",
-            "summary": " / PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company",
-            "urls": [
-              "https://x.com/rauchg/status/2127907745345229302",
-              "https://x.com/rauchg/status/2127953419788865985"
-            ]
-          },
-          {
-            "author": "Ryo Lu",
-            "role": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyo…",
-            "summary": "software as a medium every feature we ship becomes obsolete. versions get replaced in days. rewrites happen in weeks. even the name on the icon eventually changes. but the ideas stay. a way of organizing information. a… / life in taipei has been great 😌",
-            "urls": [
-              "https://x.com/ryolu_/status/2127942629627404612",
-              "https://x.com/ryolu_/status/2127930953708585082"
-            ]
-          },
-          {
-            "author": "Swyx",
-            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
-            "summary": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive. 2 prompts: - \"find speed issues\" - \"fix for perf and perceived pe… / reasons why your app is slow Across full-stack AI/media apps (especially edge/serverless ones like this), performance issues almost always fall into **8 recurring patterns**: ### 1. Over-eager code splitting (\"click-tim…",
-            "urls": [
-              "https://x.com/swyx/status/2127851987467444559",
-              "https://x.com/swyx/status/2127886875285463080"
-            ]
-          },
-          {
-            "author": "Peter Steinberger",
-            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
-            "summary": "I love how codex still talks about \"handwritten code\" 😅 / \"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent compatibility software.\"",
-            "urls": [
-              "https://x.com/steipete/status/2127976238937784585",
-              "https://x.com/steipete/status/2127983650272919662"
-            ]
-          },
-          {
-            "author": "Peter Yang",
-            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
-            "summary": "Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks. I still remember just a few months ago people were saying Gemini was over. OpenAI's 6.2 models aren't my favorite but they still have… / I think @OpenAI's models are still the best at browser / computer use and if you think about all the random online forms, busywork, and BS we have to deal with when interacting with legacy websites it's a very important…",
-            "urls": [
-              "https://x.com/petergyang/status/2127875894249480476",
-              "https://x.com/petergyang/status/2127991805526634948"
-            ]
-          },
-          {
-            "author": "Aaron Levie",
-            "role": "ceo @box - your business lives in content. unleash it with AI",
-            "summary": "We just announced our Q3 earnings at Box, coming in at $333 million in revenue for the quarter, reaching $1.7 billion in RPO, and guiding to $1.3 billion in revenue for the year. Huge thanks to all our customers, partne…",
-            "urls": [
-              "https://x.com/levie/status/2127974157589860732"
-            ]
-          }
-        ],
-        "official_blogs": [],
-        "podcasts": [
-          {
-            "source": "Latent Space",
-            "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero",
-            "summary": "Like, uh, benchmarks are getting saturated every couple of weeks now. So we have 100,000 people ready to tune for the models, uh, via Antigravity, and it's- Behavior is even more important because the models are trying to cheat and deceive in many interesting ways. So you really need to think about how you align the models and how you teach them to be hones…",
-            "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI"
           }
         ]
       },
