@@ -1,7 +1,121 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "workflow": "follow-builders",
   "groups": [
+    {
+      "title": "AI Builders Digest",
+      "date": "2026-12-15",
+      "source": "follow-builders",
+      "source_url": "https://github.com/zarazhangrui/follow-builders",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 18,
+        "totalTweets": 36,
+        "blogPosts": 0,
+        "feedGeneratedAt": "2026-12-15T06:35:40.457Z"
+      },
+      "sections": {
+        "x_twitter": [
+          {
+            "author": "Claude",
+            "role": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Tal…",
+            "summary": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to da… / On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll through your upcoming meetings, or type in your groceries and have them sorted by aisle.",
+            "urls": [
+              "https://x.com/claudeai/status/2132534213522149429",
+              "https://x.com/claudeai/status/2132534216324006208"
+            ]
+          },
+          {
+            "author": "Sam Altman",
+            "role": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+            "summary": "Skydive is very fast and when it works well you feel like a superhero. It is a small reminder of how much better technology can get. / got some magic for you today!",
+            "urls": [
+              "https://x.com/sama/status/2132570430586376613",
+              "https://x.com/sama/status/2132515465570419164"
+            ]
+          },
+          {
+            "author": "Thibault Sottiaux",
+            "role": "Codex & ChatGPT @OpenAI",
+            "summary": "48 days later Narrator: It turns out, they indeed had locked in. / Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive! Starting on MacOS, with Windows to follow.",
+            "urls": [
+              "https://x.com/thsottiaux/status/2132579380165849579",
+              "https://x.com/thsottiaux/status/2132558049995010532"
+            ]
+          },
+          {
+            "author": "Josh Woodward",
+            "role": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+            "summary": "🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and So…",
+            "urls": [
+              "https://x.com/joshwoodward/status/2132521071551402326"
+            ]
+          },
+          {
+            "author": "Peter Steinberger",
+            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
+            "summary": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start.",
+            "urls": [
+              "https://x.com/steipete/status/2132570587646365909"
+            ]
+          },
+          {
+            "author": "Guillermo Rauch",
+            "role": "@vercel CEO",
+            "summary": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. A team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to b… / ✅ ver · cél ❌ vér · cel",
+            "urls": [
+              "https://x.com/rauchg/status/2132615010811851148",
+              "https://x.com/rauchg/status/2132663978543534086"
+            ]
+          },
+          {
+            "author": "Garry Tan",
+            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
+            "summary": "Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a Brooklyn subway platform. He died nine days later. What does justice look like for his family… / Register for free here",
+            "urls": [
+              "https://x.com/garrytan/status/2132569109779124531",
+              "https://x.com/garrytan/status/2132569192792748211"
+            ]
+          },
+          {
+            "author": "Dan Shipper",
+            "role": "ceo @every | the only subscription you need to stay at the edge of AI",
+            "summary": "my vibe check of Skydive from OpenAI: / op eds by famous people have always been largely ghost written now it’s just cheaper",
+            "urls": [
+              "https://x.com/danshipper/status/2132636143149887702",
+              "https://x.com/danshipper/status/2132616806405726342"
+            ]
+          },
+          {
+            "author": "Google Labs",
+            "role": "Google’s home for our latest AI tools and experiments.",
+            "summary": "One of our favorite aspects of building Pillowfort was getting to partner with real design studios to see how they used the tool, what clicked, and how it could naturally integrate into their existing workflows. Here's…",
+            "urls": [
+              "https://x.com/GoogleLabs/status/2132556447838007673"
+            ]
+          },
+          {
+            "author": "Swyx",
+            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
+            "summary": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed / @pangram",
+            "urls": [
+              "https://x.com/swyx/status/2132643502832169199",
+              "https://x.com/swyx/status/2132584322570076506"
+            ]
+          }
+        ],
+        "official_blogs": [],
+        "podcasts": [
+          {
+            "source": "Unsupervised Learning",
+            "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
+            "summary": "Speaker 1 | 00:00 - 00:22 I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's obviously been a really critical aspect of this and has changed things pretty dynamically. But frankly, there's actuall…",
+            "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y"
+          }
+        ]
+      },
+      "errors": []
+    },
     {
       "title": "AI Builders Digest",
       "date": "2026-12-14",
@@ -685,120 +799,6 @@
             "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
             "summary": "It's like, uh, we're paying now let, let's say like $2 million per month, uh, to our creators. It's like four times as much, uh, as last year. Uh, yeah. You get one API key- So why-... you get access to 100,000 of services because, like, if, if we want agents to, to, to complete ever longer jobs and more complicated ones, uh, at some point we'll have to giv…",
             "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y"
-          }
-        ]
-      },
-      "errors": []
-    },
-    {
-      "title": "AI Builders Digest",
-      "date": "2026-12-08",
-      "source": "follow-builders",
-      "source_url": "https://github.com/zarazhangrui/follow-builders",
-      "stats": {
-        "podcastEpisodes": 1,
-        "xBuilders": 12,
-        "totalTweets": 26,
-        "blogPosts": 0,
-        "feedGeneratedAt": "2026-12-08T06:29:59.057Z"
-      },
-      "sections": {
-        "x_twitter": [
-          {
-            "author": "Josh Woodward",
-            "role": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-            "summary": "Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :) / Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand's colors and f…",
-            "urls": [
-              "https://x.com/joshwoodward/status/2129985085416042684",
-              "https://x.com/joshwoodward/status/2130022205451026576"
-            ]
-          },
-          {
-            "author": "Guillermo Rauch",
-            "role": "@vercel CEO",
-            "summary": "Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined / I was going to post a “request for startups” for agents that build autonomous companies. But they’re already here. The future is happening so fast 😊",
-            "urls": [
-              "https://x.com/rauchg/status/2129983256737259716",
-              "https://x.com/rauchg/status/2130009338416951585"
-            ]
-          },
-          {
-            "author": "Peter Yang",
-            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
-            "summary": "Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he was already down. Honestly am still angry about this. / \"We will never hire a thousand people.\" From @jsnnsa at @spawn: \"This is mostly because agents can now do about a thousand people's worth of work. In 2024, when I started Spawn, I tweeted something like, I think it's po…",
-            "urls": [
-              "https://x.com/petergyang/status/2130132842059534504",
-              "https://x.com/petergyang/status/2130105107627102466"
-            ]
-          },
-          {
-            "author": "Google Labs",
-            "role": "Google’s home for our latest AI tools and experiments.",
-            "summary": "Turn your camera roll into promotional videos for your business 🤯 Starting today, Pomelli is adding THREE new video formats: —Multi-scene promo videos —Highlight reels —Hands-on product demos Try it today:",
-            "urls": [
-              "https://x.com/GoogleLabs/status/2129999575306187070"
-            ]
-          },
-          {
-            "author": "Garry Tan",
-            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
-            "summary": "AI has real world benefits and we are seeing it in healthcare now Just scratching the surface / AI means if you can talk, you can build",
-            "urls": [
-              "https://x.com/garrytan/status/2129937329930518559",
-              "https://x.com/garrytan/status/2130125584378528197"
-            ]
-          },
-          {
-            "author": "Ryo Lu",
-            "role": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyo…",
-            "summary": "went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance watch on YouTub… / how about high density UI… on a phone? ryOS now available on the App Store",
-            "urls": [
-              "https://x.com/ryolu_/status/2129929845006303729",
-              "https://x.com/ryolu_/status/2129983077518922230"
-            ]
-          },
-          {
-            "author": "Amjad Masad",
-            "role": "ceo @replit. civilizationist",
-            "summary": "In 1956, the year AI was established as a field, the first major application was an automated theorem prover. Bertrand Russell, who had spent a decade working on Principia Mathematica, loved it and predicted that “every… / Enterprise Vibe Coding with Replit is #1 business best seller in one of Japan’s largest bookstores.",
-            "urls": [
-              "https://x.com/amasad/status/2129955003079250084",
-              "https://x.com/amasad/status/2130021644710396273"
-            ]
-          },
-          {
-            "author": "Swyx",
-            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
-            "summary": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart from @petergostev meanwhile @_mohansolo now reports 5m antigravity users,… / basically how @ScottWu46 recruits avengers",
-            "urls": [
-              "https://x.com/swyx/status/2130149628951793938",
-              "https://x.com/swyx/status/2130162035245937082"
-            ]
-          },
-          {
-            "author": "Aditya Agarwal",
-            "role": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbo…",
-            "summary": "Give this kid a Fields Medal already.",
-            "urls": [
-              "https://x.com/adityaag/status/2130122426575204644"
-            ]
-          },
-          {
-            "author": "Aaron Levie",
-            "role": "ceo @box - your business lives in content. unleash it with AI",
-            "summary": "Context is everything for agents, and will entirely determine whether companies can actually get real leverage from AI or not. If people need access to right data to be productive, agents need it 100X more. Knowledge ma…",
-            "urls": [
-              "https://x.com/levie/status/2130181274728046692"
-            ]
-          }
-        ],
-        "official_blogs": [],
-        "podcasts": [
-          {
-            "source": "Latent Space",
-            "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
-            "summary": "Maybe last year, the kind of like dominant approach to training a robot, uh, to replicate or learn a task from demonstration was, uh, a teleoperation. You had a lot of companies raising a lot of money to create a sort of like teleoperation farms, where you have people with like joysticks or controllers, right? That then teleoperate a robot next to them to m…",
-            "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ"
           }
         ]
       },
