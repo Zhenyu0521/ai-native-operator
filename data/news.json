@@ -1,7 +1,122 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "workflow": "follow-builders",
   "groups": [
+    {
+      "title": "AI Builders Digest",
+      "date": "2026-12-19",
+      "source": "follow-builders",
+      "source_url": "https://github.com/zarazhangrui/follow-builders",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 12,
+        "totalTweets": 29,
+        "blogPosts": 0,
+        "feedGeneratedAt": "2026-12-19T06:25:00.447Z"
+      },
+      "sections": {
+        "x_twitter": [
+          {
+            "author": "Thibault Sottiaux",
+            "role": "Codex & ChatGPT @OpenAI",
+            "summary": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. / Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+            "urls": [
+              "https://x.com/thsottiaux/status/2134162240869916889",
+              "https://x.com/thsottiaux/status/2134009075126161575"
+            ]
+          },
+          {
+            "author": "Claude",
+            "role": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Tal…",
+            "summary": "EINDER is Boris Acket’s ongoing series about the pull between control and surrender. For this edition, Boris used Claude Code to build a 3D simulation, so he could sketch how the fabric might move before it was ever hun…",
+            "urls": [
+              "https://x.com/claudeai/status/2133949120301912506"
+            ]
+          },
+          {
+            "author": "Josh Woodward",
+            "role": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+            "summary": "🎉 New in Gemini: Gemini Helium We love how fast and accurate this model is on multi-step and multi-turn tasks. Enjoy! / ✅ Papercut fixed: adjust how fast Gemini talks You can now set the speaking speed between 0.75x and 2x in Settings > Voice on Android and iOS. The speed applies to Gemini Live and anything Gemini reads aloud. Any 2x’ers…",
+            "urls": [
+              "https://x.com/joshwoodward/status/2133966794465632637",
+              "https://x.com/joshwoodward/status/2133975780048937262"
+            ]
+          },
+          {
+            "author": "Guillermo Rauch",
+            "role": "@vercel CEO",
+            "summary": "The legendary $5 Vercel plan of the prophecy is here. Enjoy! 🎅 / In its first 6 weeks, Vercel Security Review has fixed 110,000+ vulnerabilities. Of which 27,000 were critical or high The biggest W here is that we're preventing vulnerabilities from being shipped in the first place. O…",
+            "urls": [
+              "https://x.com/rauchg/status/2134063735912460781",
+              "https://x.com/rauchg/status/2134027907999887617"
+            ]
+          },
+          {
+            "author": "Peter Yang",
+            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
+            "summary": "I am very optimistic about AI but job displacement is going to be very real in 2027 around the world. The reality is that most white collar work at most companies AI can handle end to end or maybe you need 1/10th of the… / I think 2027 is going to see knowledge workers around the world face layoffs and loss of purpose, even while AI leads to rapid breakthroughs in science and other fields. If you've been trained your whole career to climb…",
+            "urls": [
+              "https://x.com/petergyang/status/2134078960518762551",
+              "https://x.com/petergyang/status/2134041191406813392"
+            ]
+          },
+          {
+            "author": "Thariq",
+            "role": "at your service @openai, formerly Claude Code @anthropicai",
+            "summary": "over the holidays I’ll try and do a livestream with some cracked game design friends like @OdyLUNCHBOY (one of the creators of TFT)",
+            "urls": [
+              "https://x.com/trq212/status/2134084249175404705"
+            ]
+          },
+          {
+            "author": "Matt Turck",
+            "role": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Lands…",
+            "summary": "Breaking: entire venture capital industry at risk / Seed investor when a startup they completely forgot about pivots and gets acquired for billions",
+            "urls": [
+              "https://x.com/mattturck/status/2134115367664406568",
+              "https://x.com/mattturck/status/2134043672572289445"
+            ]
+          },
+          {
+            "author": "Dan Shipper",
+            "role": "ceo @every | the only subscription you need to stay at the edge of AI",
+            "summary": "a few of my predictions for AI in 2027 / very silly",
+            "urls": [
+              "https://x.com/danshipper/status/2134048958423187788",
+              "https://x.com/danshipper/status/2134118494547726536"
+            ]
+          },
+          {
+            "author": "Amjad Masad",
+            "role": "ceo @replit. civilizationist",
+            "summary": "GPT2 could come up with more convincing AGI takeover scenarios. / No better testament to Replit’s security than being trusted by the companies that secure everyone else’s software.",
+            "urls": [
+              "https://x.com/amasad/status/2134106173506978244",
+              "https://x.com/amasad/status/2134077116895658399"
+            ]
+          },
+          {
+            "author": "Swyx",
+            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
+            "summary": "My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then biggest-ever bull case thesis for why $TEAM was one of the most enduring SaaS businesses of all time, with an unstoppable revenue eng… / still my #1 KPI of all time",
+            "urls": [
+              "https://x.com/swyx/status/2133952036786110841",
+              "https://x.com/swyx/status/2134158944625111167"
+            ]
+          }
+        ],
+        "official_blogs": [],
+        "podcasts": [
+          {
+            "source": "Latent Space",
+            "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+            "summary": "Our line is that individuals have never achieved anything, teams achieved everything. We showed the early Macintosh, uh, pictures of Steve Jobs, you know, but we blacked out Steve Jobs, and you saw all the other people behind him that made the Macintosh. We have a massive graph. We're now north of two hundred and fifty billion objects and connections. You k…",
+            "url": "https://www.youtube.com/@LatentSpacePod"
+          }
+        ]
+      },
+      "errors": []
+    },
     {
       "title": "AI Builders Digest",
       "date": "2026-12-18",
@@ -684,121 +799,6 @@
             "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
             "summary": "Speaker 1 | 00:00 - 00:22 I firmly believe that someday Devon will replace me as CEO. It's very clear that any kind of specific knowledge work that humans do, like, there's no reason to expect that computers can't also do the same. Every major organization in the world should be going, like, five x faster. Someday, we will get to see what it's like, you kno…",
             "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo"
-          }
-        ]
-      },
-      "errors": []
-    },
-    {
-      "title": "AI Builders Digest",
-      "date": "2026-12-12",
-      "source": "follow-builders",
-      "source_url": "https://github.com/zarazhangrui/follow-builders",
-      "stats": {
-        "podcastEpisodes": 1,
-        "xBuilders": 18,
-        "totalTweets": 38,
-        "blogPosts": 0,
-        "feedGeneratedAt": "2026-12-12T06:32:30.036Z"
-      },
-      "sections": {
-        "x_twitter": [
-          {
-            "author": "Thibault Sottiaux",
-            "role": "Codex & ChatGPT @OpenAI",
-            "summary": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST.… / Happy GPT-6.3 Astra day. Reset landed.",
-            "urls": [
-              "https://x.com/thsottiaux/status/2131494304573215049",
-              "https://x.com/thsottiaux/status/2131602423676641488"
-            ]
-          },
-          {
-            "author": "Sam Altman",
-            "role": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-            "summary": "GPT-5.2 launched a year ago today 🫡 / i love to see this",
-            "urls": [
-              "https://x.com/sama/status/2131569901655429287",
-              "https://x.com/sama/status/2131546209353634026"
-            ]
-          },
-          {
-            "author": "Peter Steinberger",
-            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
-            "summary": "persistent reasoning is way better than /goal",
-            "urls": [
-              "https://x.com/steipete/status/2131510053069087090"
-            ]
-          },
-          {
-            "author": "Matt Turck",
-            "role": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Lands…",
-            "summary": "New level of success in tech unlocked: are you even adorable",
-            "urls": [
-              "https://x.com/mattturck/status/2131484834409111726"
-            ]
-          },
-          {
-            "author": "Guillermo Rauch",
-            "role": "@vercel CEO",
-            "summary": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm rem… / Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia & Dalian University.  Absolutely incredible open research contribution by @AnkaHeChen. Not only did she \"solve\" (get it?!) cloth physics, i…",
-            "urls": [
-              "https://x.com/rauchg/status/2131440812827525386",
-              "https://x.com/rauchg/status/2131560563985756662"
-            ]
-          },
-          {
-            "author": "Thariq",
-            "role": "at your service @openai, formerly Claude Code @anthropicai",
-            "summary": "you have to start somewhere / I think millennials and zoomers see nonprofits and NGOs as forms of grifting which is why measuring utility of them is so important, but that is imo more of a measure of decline of these instiutions. Good non-profits ar…",
-            "urls": [
-              "https://x.com/trq212/status/2131588023511032238",
-              "https://x.com/trq212/status/2131522629748375631"
-            ]
-          },
-          {
-            "author": "Alex Albert",
-            "role": "Research @AnthropicAI",
-            "summary": "They let me host a podcast If you could ask anyone at Anthropic one question, what would it be? Hard ones welcome Reply here or send a voice note to podcast at anthropic dot com and you might end up on the show / listen to the first episodes wherever you get your pods",
-            "urls": [
-              "https://x.com/alexalbert__/status/2131429731061146017",
-              "https://x.com/alexalbert__/status/2131429732638142839"
-            ]
-          },
-          {
-            "author": "Dan Shipper",
-            "role": "ceo @every | the only subscription you need to stay at the edge of AI",
-            "summary": "here's how Astra 6.3 writes vs other frontier models each line is a sentence as long as its word count, when a new sentence starts the line turns right. grey is meta commentary you can see astra has short sentences and… / Astra 6.3 seems to have more casual and relatable writing patterns than 6.2 and every other frontier model it tends to use \"you\" and talk about concrete things in the world much more than other models:",
-            "urls": [
-              "https://x.com/danshipper/status/2131471022029160857",
-              "https://x.com/danshipper/status/2131471281119977977"
-            ]
-          },
-          {
-            "author": "Garry Tan",
-            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
-            "summary": "Protect general purpose technologies against monopoly capture, and every American wins / Capy Captains changed the way I even understand how my software factory can work It is almost certainly SOTA for what it can do for your agentic coding",
-            "urls": [
-              "https://x.com/garrytan/status/2131531718616400305",
-              "https://x.com/garrytan/status/2131598959835853265"
-            ]
-          },
-          {
-            "author": "Aaron Levie",
-            "role": "ceo @box - your business lives in content. unleash it with AI",
-            "summary": "GPT-6.3 Astra is another insane jump in model progress across a variety of domains. The biggest implication from Astra (and the latest class of models) is that anything adjacent to coding is going to be in for a major s… / As each quarter goes by, you find yourself removing more and more things that you built up to make agents even barely effective, and simultaneously expanding the surrounding systems that agents can safely work with to d…",
-            "urls": [
-              "https://x.com/levie/status/2131487204321202420",
-              "https://x.com/levie/status/2131605029044044078"
-            ]
-          }
-        ],
-        "official_blogs": [],
-        "podcasts": [
-          {
-            "source": "The MAD Podcast with Matt Turck",
-            "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
-            "summary": "Speaker 1 | 00:00 - 00:27 Over the next six to twelve months, every piece of software will probably need to be rewritten or at least parts of it will need to be rewritten, which is crazy and a little bit scary. Now is the time to, pardon my language, but haul ass and make these changes because the reality is, like, if you were to if you were to ask me in 20…",
-            "url": "https://www.youtube.com/@DataDrivenNYC/videos"
           }
         ]
       },
