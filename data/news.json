@@ -1,7 +1,120 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "workflow": "follow-builders",
   "groups": [
+    {
+      "title": "AI Builders Digest",
+      "date": "2026-12-23",
+      "source": "follow-builders",
+      "source_url": "https://github.com/zarazhangrui/follow-builders",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 15,
+        "totalTweets": 29,
+        "blogPosts": 0,
+        "feedGeneratedAt": "2026-12-23T06:28:15.233Z"
+      },
+      "sections": {
+        "x_twitter": [
+          {
+            "author": "Thibault Sottiaux",
+            "role": "Codex & ChatGPT @OpenAI",
+            "summary": "Imagine not having tried 6.3 Astra yet",
+            "urls": [
+              "https://x.com/thsottiaux/status/2135597714704670741"
+            ]
+          },
+          {
+            "author": "Garry Tan",
+            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
+            "summary": "I used to cringe at code I wrote 10 years ago. Now I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months ago. And we were proud of it at the time!…",
+            "urls": [
+              "https://x.com/garrytan/status/2135385866281607333"
+            ]
+          },
+          {
+            "author": "Peter Steinberger",
+            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
+            "summary": "Been wondering this for a while. I’m in team mono-dot + agents for teams. Having a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other.",
+            "urls": [
+              "https://x.com/steipete/status/2135460476347924791"
+            ]
+          },
+          {
+            "author": "Aaron Levie",
+            "role": "ceo @box - your business lives in content. unleash it with AI",
+            "summary": "Great post on the future of software development. It used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. We’re not fully there yet, but we’re enter… / If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this. But it’s real, and really happening in 2026. And probably provides a brief glimpse into the future. “When you…",
+            "urls": [
+              "https://x.com/levie/status/2135395649890009359",
+              "https://x.com/levie/status/2135623135399653613"
+            ]
+          },
+          {
+            "author": "Amjad Masad",
+            "role": "ceo @replit. civilizationist",
+            "summary": "This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve establish… / Since we made Replit run any codebase, I’ve been trying to find something it couldn’t run so I gave it Apollo 11 guidance code and it was still able to run it.",
+            "urls": [
+              "https://x.com/amasad/status/2135570305913651466",
+              "https://x.com/amasad/status/2135487206076920115"
+            ]
+          },
+          {
+            "author": "Peter Yang",
+            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
+            "summary": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. All I'm doing is pressing enter. / I don't know how I feel about every lab doubling limits during the holidays. I guess we shouldn't complain about free tokens but my hot take is that you should spend the next few precious days with full attention on you…",
+            "urls": [
+              "https://x.com/petergyang/status/2135543588432011338",
+              "https://x.com/petergyang/status/2135519181600866401"
+            ]
+          },
+          {
+            "author": "Claude",
+            "role": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Tal…",
+            "summary": "Claude 3D Builds is in beta on Pro, Max, and Ultra:  What are you going to build? / A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like fluted columns.",
+            "urls": [
+              "https://x.com/claudeai/status/2135497814029594905",
+              "https://x.com/claudeai/status/2135497810346922182"
+            ]
+          },
+          {
+            "author": "Zara Zhang",
+            "role": "Building  YouTube:  GitHub:",
+            "summary": "As a Christmas gift, I will de-slop your website for free for the next 24 hours Just reply with the website you want de-slopped First come, first serve! / Link to the deck (built with",
+            "urls": [
+              "https://x.com/zarazhangrui/status/2135546168788824081",
+              "https://x.com/zarazhangrui/status/2135266066427490684"
+            ]
+          },
+          {
+            "author": "Nikunj Kothari",
+            "role": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @…",
+            "summary": "Fun family project -  Meet my great great great grandfather Tolaram Kothari. @ChatGPT Astra 6.3 helped me > translate his memoirs from Hindi to English > create a 8 min film sharing the highlights from the book narrated… / texting my married friends to let them know two AI agents had a kid before they did",
+            "urls": [
+              "https://x.com/nikunj/status/2135398419107889281",
+              "https://x.com/nikunj/status/2135262131067199812"
+            ]
+          },
+          {
+            "author": "Guillermo Rauch",
+            "role": "@vercel CEO",
+            "summary": "This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world. Realtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉",
+            "urls": [
+              "https://x.com/rauchg/status/2135517524351672738"
+            ]
+          }
+        ],
+        "official_blogs": [],
+        "podcasts": [
+          {
+            "source": "No Priors",
+            "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+            "summary": "Speaker 1 | 00:05 - 00:30 Hi, listeners. Welcome back to No Priors. Today, I'm here with Jensen Huang and Gavin Baker for a special episode where we talk about NVIDIA, second chances, the importance of chips, models, and the entire AI stack to national security, and the next chapter of one of America's most important companies. Welcome, Jensen. Jensen, welc…",
+            "url": "https://www.youtube.com/@NoPriorsPodcast"
+          }
+        ]
+      },
+      "errors": []
+    },
     {
       "title": "AI Builders Digest",
       "date": "2026-12-22",
@@ -682,117 +795,6 @@
             "source": "Latent Space",
             "title": "🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics",
             "summary": "One protein, seven hundred amino acids. That's the tweet. Like, you find the right seven hundred letters, it's like, you know, seven words to make someone fall in love, right? Like it's- [laughs]... seven hundred letters to, to cure every brain disease. That's why we're doing this. Our bread-and-butter experiment is if you test these one at a time, good luc…",
-            "url": "https://www.youtube.com/@LatentSpacePod"
-          }
-        ]
-      },
-      "errors": []
-    },
-    {
-      "title": "AI Builders Digest",
-      "date": "2026-12-16",
-      "source": "follow-builders",
-      "source_url": "https://github.com/zarazhangrui/follow-builders",
-      "stats": {
-        "podcastEpisodes": 1,
-        "xBuilders": 17,
-        "totalTweets": 30,
-        "blogPosts": 0,
-        "feedGeneratedAt": "2026-12-16T06:26:44.997Z"
-      },
-      "sections": {
-        "x_twitter": [
-          {
-            "author": "Claude",
-            "role": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Tal…",
-            "summary": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building. / Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools. The core features are staying the same, including running jobs on your own clusters,…",
-            "urls": [
-              "https://x.com/claudeai/status/2132933995763511721",
-              "https://x.com/claudeai/status/2132915468659052919"
-            ]
-          },
-          {
-            "author": "Thibault Sottiaux",
-            "role": "Codex & ChatGPT @OpenAI",
-            "summary": "Skydive + GPT-6.3 Astra in persistent mode",
-            "urls": [
-              "https://x.com/thsottiaux/status/2132943121143239029"
-            ]
-          },
-          {
-            "author": "Sam Altman",
-            "role": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-            "summary": "Come for the math updates, stay for Dan's adjective choices",
-            "urls": [
-              "https://x.com/sama/status/2132863679729144211"
-            ]
-          },
-          {
-            "author": "Thariq",
-            "role": "at your service @openai, formerly Claude Code @anthropicai",
-            "summary": "The top two steams on Twitch are vibe coding",
-            "urls": [
-              "https://x.com/trq212/status/2133000468104413515"
-            ]
-          },
-          {
-            "author": "Amjad Masad",
-            "role": "ceo @replit. civilizationist",
-            "summary": "If the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one? / The number one question I get since starting Replit: Is Replit built with Replit? It's even more radical now: Nearly all work at Replit is done in Replit. Mega-bootstrapping.",
-            "urls": [
-              "https://x.com/amasad/status/2132865247400616144",
-              "https://x.com/amasad/status/2132897122131612024"
-            ]
-          },
-          {
-            "author": "Josh Woodward",
-            "role": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-            "summary": "🎉 Now rolling out: Lyria 4 (“Nano Banana for music”) Lyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus. But now you can now swap stems or genres, rewrite lyrics, t… / 🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificia…",
-            "urls": [
-              "https://x.com/joshwoodward/status/2132899782121365980",
-              "https://x.com/joshwoodward/status/2132967719947633087"
-            ]
-          },
-          {
-            "author": "Matt Turck",
-            "role": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Lands…",
-            "summary": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
-            "urls": [
-              "https://x.com/mattturck/status/2132889776088817790"
-            ]
-          },
-          {
-            "author": "Peter Yang",
-            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
-            "summary": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about: 1. Core loop: What is the central gameplay loop that makes the game fun? For ex… / I hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai, Tombstone and the like. Superhero AI CGI slop fest gets real old real fast - last good superhero movie I wa…",
-            "urls": [
-              "https://x.com/petergyang/status/2132996647269605812",
-              "https://x.com/petergyang/status/2133026644139106697"
-            ]
-          },
-          {
-            "author": "Peter Steinberger",
-            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
-            "summary": "slick.",
-            "urls": [
-              "https://x.com/steipete/status/2132972106111762749"
-            ]
-          },
-          {
-            "author": "Google Labs",
-            "role": "Google’s home for our latest AI tools and experiments.",
-            "summary": "🎶 Lyria 4 is available now in Google Flow Music 🎵 🎙️ Try it todayyyyy (note: this post is designed to be sung out loud to all of your friends, family, coworkers, etc)",
-            "urls": [
-              "https://x.com/GoogleLabs/status/2132900886397796709"
-            ]
-          }
-        ],
-        "official_blogs": [],
-        "podcasts": [
-          {
-            "source": "Latent Space",
-            "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-            "summary": "Hey everyone, we're back from NeurIPS, and it was a whole whirlwind of discussing all the top research of the year. You've-- many of you tuned in to our AlphaHive, uh, Top one hundred Papers episode, and thanks for all the positive feedback. One of the big takeaways is something I'm showing on screen now, that people are taking away that Harbor is the de fa…",
             "url": "https://www.youtube.com/@LatentSpacePod"
           }
         ]
