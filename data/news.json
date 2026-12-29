@@ -1,7 +1,102 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "workflow": "follow-builders",
   "groups": [
+    {
+      "title": "AI Builders Digest",
+      "date": "2026-12-28",
+      "source": "follow-builders",
+      "source_url": "https://github.com/zarazhangrui/follow-builders",
+      "stats": {
+        "podcastEpisodes": 1,
+        "xBuilders": 8,
+        "totalTweets": 15,
+        "blogPosts": 0,
+        "feedGeneratedAt": "2026-12-28T06:37:14.102Z"
+      },
+      "sections": {
+        "x_twitter": [
+          {
+            "author": "Thibault Sottiaux",
+            "role": "Codex & ChatGPT @OpenAI",
+            "summary": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+            "urls": [
+              "https://x.com/thsottiaux/status/2137338978378641753"
+            ]
+          },
+          {
+            "author": "Amjad Masad",
+            "role": "ceo @replit. civilizationist",
+            "summary": "Bro created a virtual H1-B body shop 😭",
+            "urls": [
+              "https://x.com/amasad/status/2137255081410220336"
+            ]
+          },
+          {
+            "author": "Guillermo Rauch",
+            "role": "@vercel CEO",
+            "summary": "Mountain Dew solved P vs NP. This must be the zk-SNARK of their Lean proof / Vercel’s 2027 product lineup is mouth-watering. Some things you’ve been longing for, some that will surprise you. Let’s ship ▲",
+            "urls": [
+              "https://x.com/rauchg/status/2137359316642562251",
+              "https://x.com/rauchg/status/2137429404385182045"
+            ]
+          },
+          {
+            "author": "Swyx",
+            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
+            "summary": "HN's single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from humans and agents. CPU: Intel(R) Xeon(R) CPU E5-2637 v4 @ 3.50GHz (3500.07-MHz K8-class CPU) FreeBSD/SMP: 2 pac… / seeking 200m to buy a hotel (i have a very specific hotel in mind, want to start high end)",
+            "urls": [
+              "https://x.com/swyx/status/2137315027711643712",
+              "https://x.com/swyx/status/2137264037499129965"
+            ]
+          },
+          {
+            "author": "Aaron Levie",
+            "role": "ceo @box - your business lives in content. unleash it with AI",
+            "summary": "The agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents effective is nothing like anything we’ve seen in tech before. Your agent architecture is probably changing in…",
+            "urls": [
+              "https://x.com/levie/status/2137398295471509893"
+            ]
+          },
+          {
+            "author": "Peter Yang",
+            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
+            "summary": "Nothing makes me roll my eyes more than seeing all the gamers on Reddit say AI can't create anything good. How much of a luddite do you have to be to be so in denial. / Claude Projects is great for coding apps and games because it lets you work on multiple features at once. I’m not sure I like it for knowledge work though as I often want to go deep on an individual thread there.",
+            "urls": [
+              "https://x.com/petergyang/status/2137339572547883505",
+              "https://x.com/petergyang/status/2137393998381953215"
+            ]
+          },
+          {
+            "author": "Zara Zhang",
+            "role": "Building  YouTube:  GitHub:",
+            "summary": "If you’re working on updating your portfolio over the holidays, here’s a complete walkthrough of how I did mine… ( / ",
+            "urls": [
+              "https://x.com/zarazhangrui/status/2137260966073315378",
+              "https://x.com/zarazhangrui/status/2137427358621786331"
+            ]
+          },
+          {
+            "author": "Dan Shipper",
+            "role": "ceo @every | the only subscription you need to stay at the edge of AI",
+            "summary": "as a 90s kid this is how the actors in the new Harry Potter look to me",
+            "urls": [
+              "https://x.com/danshipper/status/2137112234497323150"
+            ]
+          }
+        ],
+        "official_blogs": [],
+        "podcasts": [
+          {
+            "source": "Unsupervised Learning",
+            "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+            "summary": "Speaker 1 | 00:00 - 00:25 This is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, just sucking up all the supply in the world. They would, given the chance. NVIDIA wants a healthy, diverse ecosystem of p…",
+            "url": "https://www.youtube.com/@RedpointAI"
+          }
+        ]
+      },
+      "errors": []
+    },
     {
       "title": "AI Builders Digest",
       "date": "2026-12-27",
@@ -668,117 +763,6 @@
             "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
             "summary": "Now we have companies going from zero to two million dollars in ARR during the three months of YC routinely. I don't think a single company ever did that in the entire history, like pre-AI. It was just impossible. From the beginning of this year until now, we've blown past four million lines of code. So we wrote way more code in the last nine months than we…",
             "url": "https://www.youtube.com/watch?v=Jb9useQG_TE"
-          }
-        ]
-      },
-      "errors": []
-    },
-    {
-      "title": "AI Builders Digest",
-      "date": "2026-12-21",
-      "source": "follow-builders",
-      "source_url": "https://github.com/zarazhangrui/follow-builders",
-      "stats": {
-        "podcastEpisodes": 1,
-        "xBuilders": 11,
-        "totalTweets": 19,
-        "blogPosts": 0,
-        "feedGeneratedAt": "2026-12-21T06:35:32.674Z"
-      },
-      "sections": {
-        "x_twitter": [
-          {
-            "author": "Thariq",
-            "role": "at your service @openai, formerly Claude Code @anthropicai",
-            "summary": "doing full Recursive Self Improvement today (hit a new bench press PR)",
-            "urls": [
-              "https://x.com/trq212/status/2134763663517200446"
-            ]
-          },
-          {
-            "author": "Garry Tan",
-            "role": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer…",
-            "summary": "> be me > CEO of Y Combinator > put on a Christmas movie for my kids > guy discovers massive untapped demand for toys > recruits technical cofounder > builds distribution network > accidentally solves illiteracy > incum… / Klaus on Netflix is the most abundance pilled Christmas kids movie ever! - A town trapped in a multigenerational, zero-sum political feud. - An entrepreneur with initially selfish motivations discovers enormous latent d…",
-            "urls": [
-              "https://x.com/garrytan/status/2134830543112200459",
-              "https://x.com/garrytan/status/2134829492602601673"
-            ]
-          },
-          {
-            "author": "Swyx",
-            "role": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations:…",
-            "summary": "as always there is a relevant @SiliconHBO clip / aie is all 3",
-            "urls": [
-              "https://x.com/swyx/status/2134563051043205382",
-              "https://x.com/swyx/status/2134672169854697684"
-            ]
-          },
-          {
-            "author": "Peter Steinberger",
-            "role": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobs…",
-            "summary": "I feel the need to retweet this. Weekends are especially spam heavy.",
-            "urls": [
-              "https://x.com/steipete/status/2134825607020388427"
-            ]
-          },
-          {
-            "author": "Guillermo Rauch",
-            "role": "@vercel CEO",
-            "summary": "It might seem like it’s an open question, but open has already won",
-            "urls": [
-              "https://x.com/rauchg/status/2134751224343982204"
-            ]
-          },
-          {
-            "author": "Aaron Levie",
-            "role": "ceo @box - your business lives in content. unleash it with AI",
-            "summary": "You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals. In a world of AI chat tools that answer questions ad hoc for employees, evals didn’t matter much, becau…",
-            "urls": [
-              "https://x.com/levie/status/2134856154924863991"
-            ]
-          },
-          {
-            "author": "Zara Zhang",
-            "role": "Building  YouTube:  GitHub:",
-            "summary": "One question I’m obsessed with: How to use AI to enhance content creation, but still make the end result look human and authentic / Demo of what I’ve been mega-cooking 👀 Give Pomelo anything whose design you’re unhappy with or looks AI slop (landing page, presentation, PDF, client material, poster…) And it will magically make it look beautiful",
-            "urls": [
-              "https://x.com/zarazhangrui/status/2134844022795694498",
-              "https://x.com/zarazhangrui/status/2134708132962283929"
-            ]
-          },
-          {
-            "author": "Aditya Agarwal",
-            "role": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbo…",
-            "summary": "The biggest lesson of the modern age of storytelling is to be authentic and just be yourself. People might hate your message but they will respect your authenticity. Anthropic: Just call yourself what you are. Ruthlessl…",
-            "urls": [
-              "https://x.com/adityaag/status/2134809089008140781"
-            ]
-          },
-          {
-            "author": "Matt Turck",
-            "role": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Lands…",
-            "summary": "Is there even a discussion at this point that you should build and manage your own AI model (based on open weights), and build a resilient, hybrid multi-model strategy We've seen clear political risk (Washington) and ve…",
-            "urls": [
-              "https://x.com/mattturck/status/2134685206544015410"
-            ]
-          },
-          {
-            "author": "Peter Yang",
-            "role": "Practical AI tutorials and interviews for busy people | Get my best AI skills and gui…",
-            "summary": "I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive without being annoying. Naturally, his answer involved evals: \"The first step was to build an eval around prioritization. Given 50 to 100… / I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owners are using Duet: \"One owner has 12 restaurants and was running his entire business through Duet. In his channels, he had every de…",
-            "urls": [
-              "https://x.com/petergyang/status/2134774625234206851",
-              "https://x.com/petergyang/status/2134816154845904897"
-            ]
-          }
-        ],
-        "official_blogs": [],
-        "podcasts": [
-          {
-            "source": "The MAD Podcast with Matt Turck",
-            "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
-            "summary": "Speaker 1 | 00:00 - 00:22 Think about what an LLM is today, it's a model of a very old and very experienced person. I mean, who's been exposed to everything. Like, no one has that level of experience. It's absolutely drowning in dogma. The more that I feed you great creative output, even your own great creative output, the more that you're reinforcing, mimi…",
-            "url": "https://www.youtube.com/@DataDrivenNYC/videos"
           }
         ]
       },
